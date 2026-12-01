@@ -1,6 +1,6 @@
 CC = gcc
 CFLAGS = -std=c99 -Wall -Wextra
-LDLIBS = $(shell uname -s | sed -n 's/SunOS/-lsocket -lnsl/p')
+LDLIBS = $(shell uname -s | sed -n 's/SunOS/-lsocket -lnsl -lrt/p')
 
 all: server client
 
